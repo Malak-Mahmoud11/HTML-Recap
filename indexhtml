@@ -1,0 +1,153 @@
+<!DOCTYPE ht>ml
+<!-- The version of HTML -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Declares document encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- To Make The Website Responsive in the Screens Size -->
+    <title>Recap Html Tags and Benefits of Them</title>
+    <!-- To Set title for the page in a tab -->
+</head>
+<body>
+    <a href="https://github.com/Malak-Mahmoud11">HTML Links</a>
+    <!-- HTML links are used to create hyperlinks that connect one web page to another.-->
+    
+    <abbr title="Hypertext Markup Language">HTML</abbr>
+    <!-- An abbreviation -->
+    
+        <h1></h1> <h2></h2> <h3></h3> <h4></h4> <h5></h5> <h6></h6>
+        <!-- Heading Paragraph with Sizes start from 1 the largest to 6 the  smallest -->
+    
+    <p></p>
+    <!-- Paragraph -->.
+    
+    <br>
+    <!-- Break line -->
+    
+    <table></table>
+    <!-- To Create a Table or Sheet -->
+    
+    <img src="" alt="">
+    <!-- To Put a Photo and Type alternative text if the photo doesnot Render -->
+    
+    <hr>
+    <!-- Horizontal line -->
+    
+    <datalist></datalist>
+    <!-- checklist with search option -->
+     <!-- Provide autocomplete options -->
+
+     <input type="">
+     <!-- Receive a Data from user in many Style from selected type -->
+     
+     <li></li>
+     <!-- ordered list -->
+     
+     <label></label>
+    <!-- To Describe a form input or Create a caption  -->
+
+     <nav></nav>
+     <!-- navigation bar -->
+
+    <button></button>
+    <!-- Clickable Button To make an Spesefic Mission -->
+    
+        <div></div>
+        <!-- a Section had grouped in 1 element to share in his Properties -->
+    
+    <ul></ul>
+    <!-- un ordered list -->
+
+     <blockquote></blockquote>
+     <!-- Quoted text -->
+
+     <b></b><strong></strong>
+     <!-- Bold Text -->
+
+     <em></em><i></i>
+     <!-- emphasized text -->
+
+     <script></script>
+     <!-- Type many script in a html page -->
+
+     <style></style>
+     <!-- Type many style in a html page -->
+     
+     <iframe></iframe>
+     <!-- iframe -->
+     
+     <time></time>
+     <!-- A specific date or time -->
+
+     <section></section>
+   <!-- introduces semantic sectioning in HTML5 -->
+
+     <footer></footer>
+     <!-- footer section instead of div has a footer class -->
+
+     <audio></audio> <video></video>
+    <!-- HTML5 element is used for media playback -->
+          
+    <map></map>
+     <!-- HTML element defines a client-side image map -->
+
+
+    <form></form>
+    <!-- To Create a Form and Receive Data from user -->
+
+
+    <textarea></textarea>
+    <!-- To Receive a Large Text from user -->
+
+
+    <select></select>
+    <!-- To Create a Dropdown List -->
+
+
+    <option></option>
+    <!-- To Add an Option inside a Select -->
+
+
+    <main></main>
+    <!-- The Main Content of the Page -->
+
+
+    <header></header>
+    <!-- The Header or Top Section of the Page -->
+
+
+    <article></article>
+    <!-- Independent Content like a Blog Post or News -->
+
+
+    <aside></aside>
+    <!-- Content related to the Main Content like a Sidebar -->
+
+
+    <mark></mark>
+    <!-- To Highlight a Part of Text -->
+
+
+    <small></small>
+    <!-- To Make Text Smaller -->
+
+
+    <sub></sub>
+    <!-- To Write Subscript Text -->
+
+          
+    
+        header  : Represents the introductory content or a group of navigational links.
+        aside   : Represents content that is tangentially related to the main content, such as sidebars or pull quotes.
+          nav     : Represents a section of navigation links.
+          section : Represents a thematic grouping of content.
+          main    : Represents the main content of the document.
+          article : Represents a self-contained piece of content, such as a blog post or news article.
+        footer  : Represents the footer of a document or section, typically containing copyright information or links.
+
+    <!--  several semantic elements -->
+    
+    
+</body>
+</html>
